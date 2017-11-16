@@ -1,18 +1,18 @@
 ## What is BI Automation Tool?
 
-This tool performs Data validation & Data Analysis by executing a large number of SQL blocks automatically and captures the execution result and analyze the mismatch data.
+This tool performs Data validation & Data Analysis by executing a large number of SQL blocks automatically and captures the execution result and analyse the mismatch data.
 
 ## Problem statement:
 
 * As part of ETL testing, the tester has to make sure the data from data sources are populated correctly in DataMart as per the business logic. 
 
-* Data validation can be done by preparing SQL script as per the business logic & executing the SQL blocks in query analyzer tool.
+* Data validation can be done by preparing SQL script as per the business logic & executing the SQL blocks in query analyser tool.
 
-* Manually executing the Query, analyzing & capturing samples consuming more time. 
+* Manually executing the Query, analysing & capturing samples consuming more time. 
 
 ## Solution description:
 
-BI automation tool will automatically execute a large number of the SQL's blocks and captures the execution result and analyze the mismatch data and report the result to the user.  
+BI automation tool will automatically execute a large number of the SQL's blocks and captures the execution result and analyse the mismatch data and report the result to the user.  
 
 ## Projected Benefits of BI Automation:
 * Reduce Production Cost
@@ -26,3 +26,16 @@ BI automation tool will automatically execute a large number of the SQL's blocks
 
 ## Flow Diagram:
 ![Flow Diagram](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/Process_Flow.PNG)
+
+## Features of the BI automating framework:
+
+* Allows you to Input maximum number of SQL Files or SQL Blocks
+* Allows you perform Data Validation, Duplicate validation, Null & Count Validation
+* Easy to Define the Input and Output parameters
+* Easy to Install the Automation framework in any machine without any licensed software
+* Scripts developed with comments lines which easier to understand
+* Allows you create the Customizable reports
+* Easy to change the DB links definitions
+* Runs in Windows background without impacting any other programs
+* Can also be to use to Test the production Databases.
+* Automatically send an email with Test results after each execution. 
