@@ -60,8 +60,18 @@ BI automation tool will automatically execute a large number of the SQL's blocks
 
 ## Configuration - Step by Step Guide 
 ### Step1 - Setup ODBC Connection
-Please provide your database username & password and ensure that you uncheck the ' Enable Query Timeout' option to run the large SQL blocks. 
+Please provide your database username & password and ensure that you uncheck the ' Enable Query Timeout' option to run the large SQL blocks.  
+
 ![](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/ODBC_Screenshot.png)
 ### Step2 - Download Global.xlsx file & pass the parameters as needed.  
+
 ![](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/Global_File_Screenshot.PNG)
 
+### Step3: Create the Input folder as follows & place 'BI-Automation-v.3.15.a.vbs' & 'Global.xlsx' file on the same folder.
+
+![](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/Folders_screenshot.png)
+
+### Step4: SQL file format. 
+All the input SQL files should be in the following format and it is recommended to have primary Key columns at the beginning of each query. 
+
+![](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/SQL_format_screenshot.png)
