@@ -57,3 +57,8 @@ BI automation tool will automatically execute a large number of the SQL's blocks
 * Tool can skip the problem queries and move to next query
 * Option to Send the Test result through mail to an individual or a group
 * Option to Set the Query Execution Time.
+
+## Configuration - Step by Step Guide 
+### Step1- Setup ODBC Connection
+Please provide your database username & password and ensure that you uncheck the ' Enable Query Timeout' option to run the large SQL blocks.
+
