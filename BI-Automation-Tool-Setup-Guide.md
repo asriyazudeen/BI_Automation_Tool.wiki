@@ -1,6 +1,12 @@
-# What is BI Automation Tool?
+## What is BI Automation Tool?
 
 This tool performs Data validation & Data Analysis by executing a large number of SQL blocks automatically and captures the execution result and analyze the mismatch data.
 
+## Problem statement:
 
+* As part of ETL testing, the tester has to make sure the data from data sources are populated correctly in DataMart as per the business logic. 
+
+* Data validation can be done by preparing SQL script as per the business logic & executing the SQL blocks in query analyzer tool.
+
+* Manually executing the Query, analyzing & capturing samples consuming more time. 
 
