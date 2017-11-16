@@ -10,3 +10,6 @@ This tool performs Data validation & Data Analysis by executing a large number o
 
 * Manually executing the Query, analyzing & capturing samples consuming more time. 
 
+## Solution description:
+
+BI automation tool will automatically execute a large number of the SQL's blocks and captures the execution result and analyze the mismatch data and report the result to the user.  
