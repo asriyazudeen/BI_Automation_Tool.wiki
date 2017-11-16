@@ -1,6 +1,13 @@
 ## What is BI Automation Tool?
 
-This tool performs Data validation & Data Analysis by executing a large number of SQL blocks automatically and captures the execution result and analyse the mismatch data.
+This tool performs Data validation & Data Analysis by executing a large number of SQL blocks automatically and captures the execution result and analyse the mismatch data.The  framework supports the following types of SQL queries & operations, 
+
+1. Data validation 
+2. Count validation
+3. Duplicate & Null check
+4. DB Link check & replacements
+5. Captures sample mismatches
+6. Highlights the mismatch fields
 
 ## Problem statement:
 
