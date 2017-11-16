@@ -13,3 +13,13 @@ This tool performs Data validation & Data Analysis by executing a large number o
 ## Solution description:
 
 BI automation tool will automatically execute a large number of the SQL's blocks and captures the execution result and analyze the mismatch data and report the result to the user.  
+
+## Projected Benefits of BI Automation:
+* Reduce Production Cost
+* Improved Quality and Reliability
+* More efficient 
+* Increase in Productivity
+* Better Quality Assurance
+* Repeatability
+* Auto Scheduling 
+* Auto Mailing 
