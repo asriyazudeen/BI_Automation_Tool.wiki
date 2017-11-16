@@ -39,3 +39,14 @@ BI automation tool will automatically execute a large number of the SQL's blocks
 * Runs in Windows background without impacting any other programs
 * Can also be to use to Test the production Databases.
 * Automatically send an email with Test results after each execution. 
+* Easy to determine the results of each Test cases
+* It captures the Query Execution time 
+* It calculates the number of SQL blocks in the file
+* It will automatically create the new folders with current timestamp  for each test execution
+* Captures easily understandable discrepancies result with both source and target query’s along with sample mismatches IDs
+* Capable of handling all types of SQL queries
+* Automatically Captures the SQL Error or DB connectivity errors
+* Option to define the no of sample mismatch records required
+* Tool can skip the problem queries and move to next query
+* Option to Send the Test result through mail to an individual or a group
+* Option to Set the Query Execution Time.
