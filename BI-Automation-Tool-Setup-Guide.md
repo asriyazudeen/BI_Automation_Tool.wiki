@@ -23,3 +23,5 @@ BI automation tool will automatically execute a large number of the SQL's blocks
 * Repeatability
 * Auto Scheduling 
 * Auto Mailing 
+
+## Flow Diagram:
