@@ -25,3 +25,4 @@ BI automation tool will automatically execute a large number of the SQL's blocks
 * Auto Mailing 
 
 ## Flow Diagram:
+![Flow Diagram](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/Process_Flow.PNG)
