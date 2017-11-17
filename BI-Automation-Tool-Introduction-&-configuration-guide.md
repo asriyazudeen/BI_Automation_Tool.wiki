@@ -81,3 +81,9 @@ You are all set now. Double check the 'BI-Automation-v.3.15.a.VBS' file to start
 If you are facing any issues, please reach out to me at asriyazudeen@gmail.com
 
 Thank you & Good Luck
+
+##Outfiles Screenshots
+## Execution Summary File
+![](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/Summary_screenshot.PNG)
+## Test Result files
+![](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/Test_results_Screenshot.PNG)
