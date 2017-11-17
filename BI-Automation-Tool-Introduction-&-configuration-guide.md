@@ -76,7 +76,7 @@ All the input SQL files should be in the following format and it is recommended 
 
 ![](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/SQL_format_screenshot.png)
 
-## Outfiles Screenshots
+## Output files Screenshots
 ### Execution Summary File
 ![](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/Summary_screenshot.PNG)
 ### Test Result files
