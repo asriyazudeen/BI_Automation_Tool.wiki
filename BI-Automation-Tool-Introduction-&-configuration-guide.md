@@ -82,7 +82,7 @@ All the input SQL files should be in the following format and it is recommended 
 ### Test Result File
 ![](https://github.com/asriyazudeen/BI_Automation_Tool/blob/master/Test_results_Screenshot.PNG)
 
-You are all set now. Double check the 'BI-Automation-v.3.15.a.VBS' file to start the execution. The output folder will be created automatically & once the execution completed the Execution Summary & the output files will be generated at the end of the execution. 
+You are all set now. Double click the 'BI-Automation-v.3.15.a.VBS' file to start the execution and It will create the output folder & the Summary file automatically. 
 
 If you are facing any issues, please reach out to me at asriyazudeen@gmail.com
 
